@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Canaillerie — Restaurant à Anglet, Chambre d’Amour (prototype)</title>
+  <meta name="description" content="La Canaillerie, restaurant à Anglet (Chambre d’Amour) : cuisine de saison, fiestas, grandes tablées et événements d’entreprise. Prototype de démonstration.">
+  <!-- Prototype non officiel : ne pas indexer. À retirer en production. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#E65A36">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="La Canaillerie — Bien manger. Bien trinquer. Recommencer.">
+  <meta property="og:description" content="Restaurant à Anglet, Chambre d’Amour. Prototype de démonstration.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,800;1,900&family=Caveat:wght@700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "La Canaillerie",
+    "address": { "@type": "PostalAddress", "addressLocality": "Anglet", "postalCode": "64600", "addressCountry": "FR" }
+  }
+  </script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="proto-bar">Prototype de démonstration non officiel — textes, photos, prix et événements illustratifs, à valider par La Canaillerie. <button type="button" data-open-proto>Ce qui est simulé</button></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="La Canaillerie, accueil">
+        <span class="brand__name">La Canaillerie</span>
+        <svg class="brand__swoosh" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7C50 1 120 1 197 5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+        <span class="brand__sub">Restaurant · Anglet</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel"><span class="burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav__toggle-label">Menu</span></button>
+      <div class="nav__panel" id="nav-panel">
+        <nav aria-label="Navigation principale">
+          <ul class="nav__links">
+            <li><a href="carte.html">La carte</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="entreprises.html">Groupes &amp; entreprises</a></li>
+            <li><a href="index.html#infos">Infos</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--sm nav__cta" href="index.html#reservation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Réserver</a>
+        <p class="nav__meta">Anglet · Chambre d’Amour</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1600&amp;q=70"
+             srcset="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=640&amp;q=70 640w,
+                     https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1024&amp;q=70 1024w,
+                     https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1600&amp;q=70 1600w,
+                     https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=2200&amp;q=70 2200w"
+             sizes="100vw" width="1600" height="1067" alt="" fetchpriority="high">
+      </div>
+      <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="stamp__disc" cx="100" cy="100" r="96"/>
+        <g class="stamp__ring">
+          <defs><path id="ring" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0"/></defs>
+          <text class="stamp__text"><textPath href="#ring">Chambre d’Amour ✺ Anglet ✺ Pays basque ✺</textPath></text>
+        </g>
+        <circle class="stamp__sun" cx="100" cy="100" r="34"/>
+        <path d="M84 104q16 14 32 0" fill="none" stroke="#242323" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="89" cy="93" r="3.5" fill="#242323"/><circle cx="111" cy="93" r="3.5" fill="#242323"/>
+      </svg>
+      <div class="container">
+        <p class="eyebrow">Anglet · Chambre d’Amour</p>
+        <h1 id="hero-title"><span class="line">Bien manger.</span><span class="line">Bien trinquer.</span><span class="line line--sun">Recommencer.</span></h1>
+        <svg class="hero__scribble" viewBox="0 0 330 22" preserveAspectRatio="none" aria-hidden="true"><path d="M4 15C80 4 170 3 326 9M40 19C120 12 210 12 290 15" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+        <p class="lead">De la bonne cuisine, de grandes tablées et des moments qui restent. Bienvenue chez les Canailles.</p>
+        <div class="hero__actions">
+          <a class="btn btn--cream" href="carte.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 3v8a3 3 0 0 0 3 3M7 3v18M4 3v6a3 3 0 0 0 3 3M10 3v6M17 3c-2 2-3 5-3 8h3v10"/></svg>Découvrir la carte</a>
+          <a class="btn" href="#reservation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Réserver une table</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group"><span>Bien manger</span><span class="star">✺</span><span>Bien trinquer</span><span class="star">✺</span><span>Recommencer</span><span class="star">✺</span><span>Grandes tablées</span><span class="star">✺</span><span>Fiestas</span><span class="star">✺</span></div>
+        <div class="marquee__group"><span>Bien manger</span><span class="star">✺</span><span>Bien trinquer</span><span class="star">✺</span><span>Recommencer</span><span class="star">✺</span><span>Grandes tablées</span><span class="star">✺</span><span>Fiestas</span><span class="star">✺</span></div>
+      </div>
+    </div>
+
+    <!-- PRÉSENTATION -->
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container intro">
+        <div class="intro__text reveal">
+          <p class="eyebrow text-coral">La vie est plus belle en canaille</p>
+          <h2 id="intro-title">À table, les Canailles&nbsp;! <span class="hand">… et l’océan pour voisin</span></h2>
+          <p class="lead">Une cuisine généreuse, des produits de saison, des moments à partager. Ici, on vient pour le plaisir de se retrouver — entre amis, en famille ou entre collègues.</p>
+          <ul class="pillars">
+            <li><span class="dot" aria-hidden="true">☀</span><span><strong>Cuisine de saison</strong><span class="desc">Une carte qui change avec le marché et l’humeur de la cuisine.</span></span></li>
+            <li><span class="dot" aria-hidden="true">♫</span><span><strong>Des fiestas</strong><span class="desc">Apéros, musique, soirées : un agenda qui donne envie de revenir.</span></span></li>
+            <li><span class="dot" aria-hidden="true">✺</span><span><strong>De grandes tablées</strong><span class="desc">Équipes, anniversaires, privatisations : on s’occupe de tout.</span></span></li>
+          </ul>
+          <a class="link-arrow" href="carte.html">Voir la carte du moment <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="intro__art reveal" data-delay="1">
+          <svg viewBox="0 0 500 460" role="img" aria-labelledby="art-title">
+            <title id="art-title">Illustration : soleil couchant, phare et vagues de l’Atlantique</title>
+            <g class="float" stroke="#E65A36" stroke-width="9" stroke-linecap="round">
+              <path d="M250 38V8M336 61l14-26M398 123l26-15M164 61l-14-26M102 123l-26-15"/>
+            </g>
+            <circle cx="250" cy="210" r="150" fill="#F4B942" stroke="#242323" stroke-width="3"/>
+            <path d="M120 175h260M110 205h280M118 235h264" stroke="#E65A36" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+            <path d="M380 92q10-10 20 0q10-10 20 0M420 130q7-7 14 0q7-7 14 0" fill="none" stroke="#242323" stroke-width="3" stroke-linecap="round"/>
+            <polygon points="120 218 40 190 40 246" fill="#F4B942" opacity=".55"/>
+            <path d="M40 392Q70 338 110 346Q140 326 172 352L196 392Z" fill="#242323"/>
+            <polygon points="98 348 138 348 130 232 106 232" fill="#FAF1DE" stroke="#242323" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M101 300h34l-1.5-22h-31zM104 256h28l-1-14h-26z" fill="#E65A36"/>
+            <rect x="102" y="212" width="32" height="20" fill="#F4B942" stroke="#242323" stroke-width="3"/>
+            <path d="M96 212h44l-22-20z" fill="#242323"/>
+            <g class="wave-anim">
+              <path d="M-20 368C40 338 90 398 150 368S260 338 320 368 430 398 520 358V470H-20Z" fill="#184A78" stroke="#242323" stroke-width="3"/>
+              <path d="M20 382c30-12 52 8 80 0M190 376c30-12 52 8 80 0M360 384c30-12 52 8 80 0" fill="none" stroke="#FAF1DE" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <path d="M262 408C292 306 402 246 486 296C446 290 414 314 424 344C444 334 462 348 456 364H520V470H262Z" fill="#0F3356" stroke="#242323" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M300 412c40-6 70 10 110 2M330 438c40-6 70 10 110 2" fill="none" stroke="#FAF1DE" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENTRÉES PRINCIPALES -->
+    <section class="section section--tight" style="padding-top:0" aria-label="Découvrir La Canaillerie">
+      <div class="container tiles">
+        <a class="tile reveal" href="carte.html">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=700&amp;q=70"
+               srcset="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=480&amp;q=70 480w, https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=900&amp;q=70 900w"
+               sizes="(min-width: 760px) 33vw, 100vw" width="700" height="700" alt="" loading="lazy" decoding="async">
+          <h3>La carte</h3><p>Au gré des saisons</p>
+          <span class="tile__go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="tile tile--sun reveal" data-delay="1" href="evenements.html">
+          <svg class="tile__vinyl" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#242323"/><circle cx="100" cy="100" r="78" fill="none" stroke="#3a3838" stroke-width="2"/><circle cx="100" cy="100" r="62" fill="none" stroke="#3a3838" stroke-width="2"/><circle cx="100" cy="100" r="34" fill="#E65A36"/><circle cx="100" cy="100" r="5" fill="#F4B942"/></svg>
+          <h3>Les fiestas</h3><p>Soirées, musique, animations</p>
+          <span class="tile__go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="tile reveal" data-delay="2" href="entreprises.html">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&amp;fit=crop&amp;w=700&amp;q=70"
+               srcset="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&amp;fit=crop&amp;w=480&amp;q=70 480w, https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&amp;fit=crop&amp;w=900&amp;q=70 900w"
+               sizes="(min-width: 760px) 33vw, 100vw" width="700" height="700" alt="" loading="lazy" decoding="async">
+          <h3>Groupes &amp; entreprises</h3><p>Vos événements sur mesure</p>
+          <span class="tile__go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CARTE DU MOMENT -->
+    <section class="section section--sun torn" id="carte" aria-labelledby="carte-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="reveal">
+            <p class="eyebrow">Le bon goût des bonnes choses</p>
+            <h2 id="carte-title">La carte du moment</h2>
+          </div>
+          <p class="reveal" data-delay="1">Un aperçu pour piocher. La carte complète se filtre par catégorie, par envie et se consulte confortablement sur mobile. <span class="demo-tag">Plats &amp; prix fictifs</span></p>
+        </div>
+        <div data-menu-teaser class="reveal">
+          <div class="tablist" role="tablist" aria-label="Catégories de la carte"></div>
+          <div class="menu-panel" id="menu-teaser-panel" role="tabpanel" tabindex="0">
+            <ul class="dish-list"></ul>
+          </div>
+        </div>
+        <p style="margin-top:32px"><a class="btn btn--atlantic" href="carte.html">Toute la carte <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ÉVÉNEMENTS -->
+    <section class="section section--paper torn" id="evenements" aria-labelledby="events-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="reveal">
+            <p class="eyebrow text-coral">Ça bouge à la Canaillerie</p>
+            <h2 id="events-title">Les fiestas <span class="hand text-coral" style="font-size:.5em">à venir</span></h2>
+          </div>
+          <p class="reveal muted" data-delay="1">Un agenda vivant, facile à mettre à jour par l’équipe chaque semaine. Les rendez-vous ci-dessous sont des exemples de formats.</p>
+        </div>
+        <ul class="agenda agenda--grid" data-agenda data-limit="3"></ul>
+        <p style="margin-top:32px"><a class="btn btn--sun" href="evenements.html">Tout l’agenda <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <div class="slogan-band torn" aria-hidden="true"><p>La vie est plus belle <em>en canaille.</em></p></div>
+
+    <!-- GROUPES & ENTREPRISES -->
+    <section class="section section--atlantic torn" id="groupes" aria-labelledby="groups-title">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Les grandes occasions méritent une grande table</p>
+          <h2 id="groups-title">Groupes &amp; entreprises</h2>
+          <p class="lead">Repas d’équipe, afterworks, anniversaires, privatisations&nbsp;: imaginons ensemble un moment à votre image, dans l’esprit Canaillerie.</p>
+          <ul class="pillars">
+            <li><span class="dot" aria-hidden="true">🍽</span><span><strong>Repas de groupe</strong><span class="desc" style="color:#cfd9e3">Menus partagés, formules à définir ensemble.</span></span></li>
+            <li><span class="dot" aria-hidden="true">🥂</span><span><strong>Afterworks</strong><span class="desc" style="color:#cfd9e3">Planches, cocktails et bonne humeur.</span></span></li>
+            <li><span class="dot" aria-hidden="true">🔑</span><span><strong>Privatisations</strong><span class="desc" style="color:#cfd9e3">Selon disponibilités et capacités à confirmer.</span></span></li>
+          </ul>
+          <div class="hero__actions">
+            <a class="btn btn--sun" href="entreprises.html#devis">Demander un devis</a>
+            <a class="btn btn--cream" href="entreprises.html">Voir les formats</a>
+          </div>
+        </div>
+        <figure class="polaroid reveal" data-delay="1">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=900&amp;q=70"
+               srcset="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=560&amp;q=70 560w, https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=900&amp;q=70 900w"
+               sizes="(min-width: 900px) 45vw, 92vw" width="900" height="675" alt="Un groupe d’amis trinque autour d’une table (photo d’illustration)" loading="lazy" decoding="async">
+          <figcaption>Santé les équipes&nbsp;!</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- RÉSERVATION -->
+    <section class="section section--coral torn" id="reservation" aria-labelledby="booking-title">
+      <div class="container booking">
+        <div class="reveal">
+          <p class="eyebrow">Une place à table&nbsp;?</p>
+          <h2 id="booking-title">On vous garde <span class="cream">une chaise&nbsp;!</span></h2>
+          <p class="booking__lead">Choisissez votre jour, votre service et le nombre de Canailles. En production, ce module ouvrira l’outil de réservation déjà utilisé par l’établissement.</p>
+        </div>
+        <form class="widget reveal" data-delay="1" data-booking novalidate aria-labelledby="widget-title">
+          <div class="widget__head"><h3 id="widget-title">Réserver</h3><span class="demo-tag">Simulation</span></div>
+          <div class="form-grid">
+            <div class="field">
+              <label class="label" for="booking-date">Date</label>
+              <input type="date" id="booking-date" name="date" required>
+            </div>
+            <div>
+              <span class="label" id="guests-label">Couverts</span>
+              <div class="stepper" role="group" aria-labelledby="guests-label">
+                <button type="button" data-step="-1" aria-label="Retirer un couvert">−</button>
+                <output aria-live="polite">2</output>
+                <button type="button" data-step="1" aria-label="Ajouter un couvert">+</button>
+              </div>
+            </div>
+            <fieldset class="full">
+              <legend>Service</legend>
+              <div class="slots">
+                <label class="slot"><input type="radio" name="service" value="déjeuner" checked><span>Déjeuner</span></label>
+                <label class="slot"><input type="radio" name="service" value="apéro"><span>Apéro</span></label>
+                <label class="slot"><input type="radio" name="service" value="dîner"><span>Dîner</span></label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="form-actions" style="margin-top:20px">
+            <button class="btn" type="submit"><span class="spinner" aria-hidden="true"></span>Voir les disponibilités</button>
+          </div>
+          <div class="widget__result" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- INFOS PRATIQUES -->
+    <section class="section torn" id="infos" aria-labelledby="infos-title" style="background:var(--cream)">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="reveal">
+            <p class="eyebrow text-coral">Infos pratiques</p>
+            <h2 id="infos-title" class="text-atlantic">On se retrouve à Anglet</h2>
+          </div>
+          <div class="demo-note reveal" data-delay="1"><strong>À confirmer :</strong><span>adresse exacte, horaires, téléphone, e-mail et réseaux sociaux n’ont pas pu être vérifiés et doivent être fournis par les gérants.</span></div>
+        </div>
+        <div class="infos">
+          <article class="info-card map-card reveal">
+            <svg class="map" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Plan stylisé de la côte, non à l’échelle">
+              <rect width="400" height="190" fill="#184A78"/>
+              <path d="M0 0h400v190H170C190 150 160 120 185 90S200 30 230 0Z" fill="#F4E6C8" transform="translate(40 0)"/>
+              <path d="M40 30c20-6 30 6 50 0M30 80c20-6 30 6 50 0M60 130c20-6 30 6 50 0" stroke="#FAF1DE" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>
+              <path d="M310 20 280 170M250 60h140" stroke="#D7C4A0" stroke-width="6"/>
+              <g transform="translate(222 70)"><path d="M0 0c-14 0-24 10-24 23 0 17 24 37 24 37s24-20 24-37C24 10 14 0 0 0Z" fill="#E65A36" stroke="#242323" stroke-width="3"/><circle cy="22" r="8" fill="#FAF1DE" stroke="#242323" stroke-width="2.5"/></g>
+            </svg>
+            <div class="map-card__body">
+              <h3>L’adresse</h3>
+              <p>Quartier de la Chambre d’Amour<br>64600 Anglet<br><em>Adresse exacte à confirmer</em></p>
+              <a class="link-arrow" style="color:var(--sun)" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Canaillerie%20Anglet" target="_blank" rel="noopener">Itinéraire <span class="visually-hidden">(ouvre Google Maps dans un nouvel onglet)</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="info-card reveal" data-delay="1">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horaires</h3>
+            <dl>
+              <dt>Déjeuner</dt><dd>à confirmer</dd>
+              <dt>Dîner</dt><dd>à confirmer</dd>
+              <dt>Fermeture</dt><dd>à confirmer</dd>
+              <dt>Saison</dt><dd>à confirmer</dd>
+            </dl>
+            <p class="muted" style="margin-top:14px;font-size:.92rem">Champ prévu pour des horaires saisonniers et des fermetures exceptionnelles.</p>
+          </article>
+          <article class="info-card reveal" data-delay="2">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Contact</h3>
+            <dl>
+              <dt>Téléphone</dt><dd>à confirmer</dd>
+              <dt>E-mail</dt><dd>à confirmer</dd>
+            </dl>
+            <div class="hero__actions" style="margin-top:18px">
+              <button class="btn btn--sm btn--cream" type="button" data-demo="Le lien vers le compte Instagram sera ajouté après validation.">Instagram</button>
+              <button class="btn btn--sm btn--cream" type="button" data-demo="Le lien vers la page Facebook sera ajouté après validation.">Facebook</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">La Canaillerie</p>
+          <p>La vie est plus belle en canaille.</p>
+        </div>
+        <nav aria-label="Liens du pied de page">
+          <h2>Explorer</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="carte.html">La carte</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="entreprises.html">Groupes &amp; entreprises</a></li>
+            <li><a href="index.html#reservation">Réserver</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Infos</h2>
+          <ul>
+            <li>Chambre d’Amour, 64600 Anglet</li>
+            <li><a href="index.html#infos">Horaires &amp; contact</a></li>
+            <li><button class="footer-btn" type="button" data-demo="Mentions légales et politique de confidentialité à rédiger pour la version de production.">Mentions légales</button></li>
+            <li><button class="footer-btn" type="button" data-open-proto>À propos du prototype</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <p>Prototype de démonstration non officiel, réalisé dans le cadre d’une proposition commerciale. Aucune affiliation validée, aucune fonctionnalité de production&nbsp;: aucun formulaire ne transmet de données.</p>
+        <p>Photographies d’illustration&nbsp;: Unsplash. © <span data-year>2026</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="proto-fab" type="button" data-open-proto>Prototype</button>
+  <dialog id="proto-dialog" aria-labelledby="proto-title">
+    <button class="dialog__close" type="button" data-close aria-label="Fermer">×</button>
+    <div class="dialog__inner">
+      <p class="eyebrow text-coral">Transparence</p>
+      <h2 id="proto-title">Ce prototype est une démo</h2>
+      <p>Il sert à visualiser une direction artistique et des parcours. Rien n’est connecté à un service réel.</p>
+      <ul>
+        <li><strong>Carte</strong> : plats, descriptions et prix fictifs.</li>
+        <li><strong>Événements</strong> : formats d’exemple, dates générées automatiquement.</li>
+        <li><strong>Réservation</strong> : aucune disponibilité vérifiée, aucune table réservée.</li>
+        <li><strong>Devis</strong> : validation réelle du formulaire, envoi simulé, aucune donnée transmise ni stockée.</li>
+        <li><strong>Infos pratiques</strong> : adresse exacte, horaires et contacts à confirmer.</li>
+        <li><strong>Photos</strong> : banque d’images Unsplash, à remplacer par des photos du lieu.</li>
+      </ul>
+      <button class="btn btn--sm btn--atlantic" type="button" data-close>Compris</button>
+    </div>
+  </dialog>
+  <dialog id="event-sheet" aria-labelledby="sheet-title">
+    <button class="dialog__close" type="button" data-close aria-label="Fermer">×</button>
+    <div class="event-sheet__media"></div>
+    <div class="event-sheet__body">
+      <span class="demo-tag">Événement d’exemple</span>
+      <h2 id="sheet-title" data-sheet-title style="margin-top:.4em;font-size:clamp(2.2rem,7vw,3rem)"></h2>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-sheet-date></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>La Canaillerie, Anglet</li>
+      </ul>
+      <p data-sheet-desc></p>
+      <div class="hero__actions">
+        <button class="btn btn--sm" type="button" data-demo="En production, ce bouton ouvrira la réservation pour cette date.">Réserver pour ce soir-là</button>
+        <button class="btn btn--sm btn--cream" type="button" data-sheet-ics>Ajouter à mon agenda</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

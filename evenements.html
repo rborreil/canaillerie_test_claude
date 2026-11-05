@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Événements & fiestas — La Canaillerie, Anglet (prototype)</title>
+  <meta name="description" content="Apéros sunset, soirées musique, grandes tablées : l’agenda de La Canaillerie à Anglet. Prototype de démonstration.">
+  <!-- Prototype non officiel : ne pas indexer. À retirer en production. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#E65A36">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Événements & fiestas — La Canaillerie, Anglet">
+  <meta property="og:description" content="Restaurant à Anglet, Chambre d’Amour. Prototype de démonstration.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,800;1,900&family=Caveat:wght@700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="proto-bar">Prototype de démonstration non officiel — textes, photos, prix et événements illustratifs, à valider par La Canaillerie. <button type="button" data-open-proto>Ce qui est simulé</button></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="La Canaillerie, accueil">
+        <span class="brand__name">La Canaillerie</span>
+        <svg class="brand__swoosh" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7C50 1 120 1 197 5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+        <span class="brand__sub">Restaurant · Anglet</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel"><span class="burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav__toggle-label">Menu</span></button>
+      <div class="nav__panel" id="nav-panel">
+        <nav aria-label="Navigation principale">
+          <ul class="nav__links">
+            <li><a href="carte.html">La carte</a></li>
+            <li><a href="evenements.html" aria-current="page">Événements</a></li>
+            <li><a href="entreprises.html">Groupes &amp; entreprises</a></li>
+            <li><a href="index.html#infos">Infos</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--sm nav__cta" href="index.html#reservation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Réserver</a>
+        <p class="nav__meta">Anglet · Chambre d’Amour</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero page-hero" aria-labelledby="page-title">
+      <div class="hero__media">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&amp;fit=crop&amp;w=1600&amp;q=70"
+             srcset="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&amp;fit=crop&amp;w=640&amp;q=70 640w,
+                     https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&amp;fit=crop&amp;w=1200&amp;q=70 1200w,
+                     https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&amp;fit=crop&amp;w=1800&amp;q=70 1800w"
+             sizes="100vw" width="1600" height="1067" alt="" fetchpriority="high">
+      </div>
+      <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="stamp__disc" cx="100" cy="100" r="96"/>
+        <g class="stamp__ring">
+          <defs><path id="ring" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0"/></defs>
+          <text class="stamp__text"><textPath href="#ring">Apéros ✺ Musique ✺ Tablées ✺ Fiestas ✺</textPath></text>
+        </g>
+        <circle cx="100" cy="100" r="34" fill="#242323"/><circle cx="100" cy="100" r="13" fill="#E65A36"/><circle cx="100" cy="100" r="3" fill="#F4B942"/>
+      </svg>
+      <div class="container">
+        <p class="eyebrow">Ça bouge à la Canaillerie</p>
+        <h1 id="page-title"><span class="line">Les</span><span class="line line--sun">fiestas</span></h1>
+        <p class="lead">Apéros au coucher du soleil, soirées musique, grandes tablées&nbsp;: l’agenda des Canailles, mis à jour par l’équipe.</p>
+      </div>
+    </section>
+
+    <section class="section torn" style="background:var(--cream)" aria-labelledby="agenda-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow text-coral">Agenda</p>
+            <h2 id="agenda-title" class="text-atlantic">Les prochains rendez-vous</h2>
+          </div>
+          <div class="demo-note"><strong>Démo :</strong><span>formats imaginés pour illustrer l’agenda. Les dates se recalculent automatiquement pour toujours paraître à venir&nbsp;; aucun événement n’est programmé.</span></div>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrer par type d’événement" data-event-filters></div>
+        <p class="results-count" data-event-count aria-live="polite"></p>
+        <ul class="agenda agenda--grid" data-agenda-full></ul>
+      </div>
+    </section>
+
+    <section class="section section--atlantic torn" aria-labelledby="newsletter-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Ne ratez plus une fiesta</p>
+          <h2 id="newsletter-title">Restez dans la bande</h2>
+          <p class="lead">Un rendez-vous par mail ou sur Instagram quand l’agenda bouge. Rien d’autre, promis.</p>
+        </div>
+        <form class="form-card" novalidate aria-labelledby="newsletter-title" data-demo-submit="Inscription non active dans le prototype : aucune adresse n’est enregistrée. En production, ce formulaire serait relié à l’outil d’e-mailing choisi (avec consentement RGPD).">
+          <div class="field">
+            <label class="label" for="nl-email">Votre e-mail</label>
+            <input id="nl-email" type="email" name="email" autocomplete="email" placeholder="prenom@exemple.fr">
+          </div>
+          <div class="form-actions" style="margin-top:16px">
+            <button class="btn" type="submit">Je m’inscris</button>
+            <span class="demo-tag">Non connecté</span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--sun torn" aria-labelledby="privat-title">
+      <div class="container booking">
+        <div>
+          <p class="eyebrow">Votre propre fiesta&nbsp;?</p>
+          <h2 id="privat-title">Anniversaire, pot de départ, soirée d’équipe…</h2>
+        </div>
+        <div class="hero__actions">
+          <a class="btn" href="entreprises.html?format=privatisation#devis">Organiser mon événement</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">La Canaillerie</p>
+          <p>La vie est plus belle en canaille.</p>
+        </div>
+        <nav aria-label="Liens du pied de page">
+          <h2>Explorer</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="carte.html">La carte</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="entreprises.html">Groupes &amp; entreprises</a></li>
+            <li><a href="index.html#reservation">Réserver</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Infos</h2>
+          <ul>
+            <li>Chambre d’Amour, 64600 Anglet</li>
+            <li><a href="index.html#infos">Horaires &amp; contact</a></li>
+            <li><button class="footer-btn" type="button" data-demo="Mentions légales et politique de confidentialité à rédiger pour la version de production.">Mentions légales</button></li>
+            <li><button class="footer-btn" type="button" data-open-proto>À propos du prototype</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <p>Prototype de démonstration non officiel, réalisé dans le cadre d’une proposition commerciale. Aucune affiliation validée, aucune fonctionnalité de production&nbsp;: aucun formulaire ne transmet de données.</p>
+        <p>Photographies d’illustration&nbsp;: Unsplash. © <span data-year>2026</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="proto-fab" type="button" data-open-proto>Prototype</button>
+  <dialog id="proto-dialog" aria-labelledby="proto-title">
+    <button class="dialog__close" type="button" data-close aria-label="Fermer">×</button>
+    <div class="dialog__inner">
+      <p class="eyebrow text-coral">Transparence</p>
+      <h2 id="proto-title">Ce prototype est une démo</h2>
+      <p>Il sert à visualiser une direction artistique et des parcours. Rien n’est connecté à un service réel.</p>
+      <ul>
+        <li><strong>Carte</strong> : plats, descriptions et prix fictifs.</li>
+        <li><strong>Événements</strong> : formats d’exemple, dates générées automatiquement.</li>
+        <li><strong>Réservation</strong> : aucune disponibilité vérifiée, aucune table réservée.</li>
+        <li><strong>Devis</strong> : validation réelle du formulaire, envoi simulé, aucune donnée transmise ni stockée.</li>
+        <li><strong>Infos pratiques</strong> : adresse exacte, horaires et contacts à confirmer.</li>
+        <li><strong>Photos</strong> : banque d’images Unsplash, à remplacer par des photos du lieu.</li>
+      </ul>
+      <button class="btn btn--sm btn--atlantic" type="button" data-close>Compris</button>
+    </div>
+  </dialog>
+  <dialog id="event-sheet" aria-labelledby="sheet-title">
+    <button class="dialog__close" type="button" data-close aria-label="Fermer">×</button>
+    <div class="event-sheet__media"></div>
+    <div class="event-sheet__body">
+      <span class="demo-tag">Événement d’exemple</span>
+      <h2 id="sheet-title" data-sheet-title style="margin-top:.4em;font-size:clamp(2.2rem,7vw,3rem)"></h2>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-sheet-date></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>La Canaillerie, Anglet</li>
+      </ul>
+      <p data-sheet-desc></p>
+      <div class="hero__actions">
+        <button class="btn btn--sm" type="button" data-demo="En production, ce bouton ouvrira la réservation pour cette date.">Réserver pour ce soir-là</button>
+        <button class="btn btn--sm btn--cream" type="button" data-sheet-ics>Ajouter à mon agenda</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

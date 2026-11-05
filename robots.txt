@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Prototype de démonstration : ne pas indexer. À remplacer en production.
